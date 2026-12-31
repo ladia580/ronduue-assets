@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rondùue. 2027 New Year Film</title>
+<style>
+  html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #1a1410; }
+  video { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+</style>
+</head>
+<body>
+<video id="v" autoplay muted loop playsinline webkit-playsinline preload="auto">
+  <source src="ronduue_newyear_2027_main_1300.mp4" type="video/mp4">
+</video>
+<script>
+  (function () {
+    var v = document.getElementById('v');
+    function tryPlay() { var p = v.play(); if (p && p.catch) { p.catch(function () {}); } }
+    tryPlay();
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) tryPlay(); });
+  })();
+</script>
+</body>
+</html>
